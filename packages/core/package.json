@@ -16,7 +16,7 @@
   "author": "NQH",
   "license": "MIT",
   "dependencies": {
-    "css-selector-generator": "^3.6.0"
+    "css-selector-generator": "^3.8.0"
   },
   "devDependencies": {
     "typescript": "^5.0.0"

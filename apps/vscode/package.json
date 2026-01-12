@@ -54,6 +54,6 @@
   },
   "dependencies": {
     "@fogo/core": "workspace:*",
-    "css-selector-generator": "^3.7.0"
+    "css-selector-generator": "^3.8.0"
   }
 }
